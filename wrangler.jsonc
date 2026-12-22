@@ -1,4 +1,4 @@
-// CFNext deployment configuration
+// CFNext deployment configuration (Workers Builds)
 {
   "name": "cfnext",
   "main": "CFNext-小说混淆版.js",
