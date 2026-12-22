@@ -8,4 +8,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Trigger Cloudflare build
-        run: curl -fsS -X POST "https://api.cloudflare.com/client/v4/workers/builds/deploy_hooks/98d5460a-2241-4e30-90b1-c39a58d0829a"
+        run: |
+          curl -sS -w '\nHTTP %{http_code}\n' -X POST -H 'Content-Type: application/json' -d '{}' "https://api.cloudflare.com/client/v4/workers/builds/deploy_hooks/98d5460a-2241-4e30-90b1-c39a58d0829a"
