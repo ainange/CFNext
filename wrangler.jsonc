@@ -1,0 +1,14 @@
+{
+  "name": "cfnext",
+  "main": "CFNext-小说混淆版.js",
+  "compatibility_date": "2026-12-22",
+  "compatibility_flags": ["allow_eval_during_startup"],
+  "keep_vars": true,
+  "workers_dev": true,
+  "kv_namespaces": [
+    { "binding": "K", "id": "27dfc8165243411c84ef0b0e831731ad" }
+  ],
+  "routes": [
+    { "pattern": "cfnext.ainange988.de5.net", "custom_domain": true }
+  ]
+}
